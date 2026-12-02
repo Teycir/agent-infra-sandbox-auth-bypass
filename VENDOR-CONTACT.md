@@ -121,3 +121,7 @@ and deferred to the vendor/CNA; no fixed-day embargo is proposed.
 
 Submitted to VulnCheck 2026-11-26 (`submission/vulncheck/`), report ID
 `3fd9874f-480e-49c5-868a-2b0bf24d1a6b`. Vendor coordination and CVE assignment are now with VulnCheck.
+
+VulnCheck could not assign a CVE, so a MITRE CNA-LR CVE ID request was submitted
+2026-12-02T14:40:20Z as `CAN-2026-2046430` (`submission/mitre/`). Upstream re-checked the same
+day: HEAD still `7f1afaf`, `latest` image digest unchanged — still unfixed.

@@ -17,7 +17,7 @@ container filesystem access as root).
 | CWE | CWE-288 (Authentication Bypass Using an Alternate Path), CWE-306 (Missing Authentication) |
 | CVE | none assigned |
 | Reported by | Teycir ([github.com/Teycir](https://github.com/Teycir)) |
-| Status | Unfixed in `1.11.0` and upstream HEAD `7f1afaf`; vendor notified 2026-11-21T21:03:02Z via best-effort maintainer contacts ([read the email](evidence/disclosure/20261121T210302Z_vendor_email.md) · [raw .eml](evidence/disclosure/20261121T210302Z_vendor_email.eml)); no upstream `SECURITY.md`/security policy; VulnCheck report `3fd9874f-480e-49c5-868a-2b0bf24d1a6b` submitted 2026-11-26 |
+| Status | Unfixed in `1.11.0` and upstream HEAD `7f1afaf` (re-verified 2026-12-02); vendor notified 2026-11-21T21:03:02Z via best-effort maintainer contacts ([read the email](evidence/disclosure/20261121T210302Z_vendor_email.md) · [raw .eml](evidence/disclosure/20261121T210302Z_vendor_email.eml)); no upstream `SECURITY.md`/security policy; VulnCheck report `3fd9874f-480e-49c5-868a-2b0bf24d1a6b` submitted 2026-11-26 (no CVE assigned); MITRE CNA-LR request `CAN-2026-2046430` submitted 2026-12-02T14:40:20Z |
 | Vendor contact | **2026-11-21T21:03:02Z** — raw email, Message-ID and bounce in [VENDOR-CONTACT.md](VENDOR-CONTACT.md) |
 | Timeline | Full UTC disclosure history in [TIMELINE.md](TIMELINE.md) |
 
@@ -174,7 +174,9 @@ Inspected the full commit range `v1.11.0..HEAD` (10 commits) and the repository 
 ## Disclosure
 
 VulnCheck report [`3fd9874f-480e-49c5-868a-2b0bf24d1a6b`](https://vulncheck.com/advisories/report)
-was submitted 2026-11-26 for CVE assignment and vendor coordination; no CVE assigned yet.
+was submitted 2026-11-26 for CVE assignment and vendor coordination. When VulnCheck could not
+assign a CVE, a MITRE CNA-LR CVE ID request was submitted 2026-12-02T14:40:20Z as
+`CAN-2026-2046430` (see `submission/mitre/`); no CVE assigned yet.
 
 Upstream publishes no `SECURITY.md`/security policy and exposes no contact links
 (`isSecurityPolicyEnabled=false`, `contactLinks=[]`), so the 2026-11-21 vendor notification used
@@ -206,4 +208,6 @@ Canonical history: [`TIMELINE.md`](TIMELINE.md).
 | 2026-11-26T12:49:53Z | VulnCheck submission package prepared; report archived | `submission/vulncheck/`, `~/BugBounty/agent-infra-sandbox/20261126/124953/` |
 | 2026-11-26T12:55Z | This repository made public with vendor-contact proof and timeline | this file, `VENDOR-CONTACT.md` |
 | 2026-11-26T13:05:50Z | VulnCheck report submitted — ID `3fd9874f-480e-49c5-868a-2b0bf24d1a6b` | `https://vulncheck.com/advisories/report` |
+| 2026-12-02T13:32Z | Upstream re-check: HEAD still `7f1afaf`, no new commits, `latest` digest `sha256:6328d7fd…` unchanged — no fix | `git ls-remote`, GHCR manifest |
+| 2026-12-02T14:40:20Z | MITRE CNA-LR CVE ID request submitted — CAN `CAN-2026-2046430` | `submission/mitre/form-answers.md` |
 | _TBD_ | Vendor response / CVE assigned | — |

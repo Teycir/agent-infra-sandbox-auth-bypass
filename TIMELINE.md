@@ -16,6 +16,8 @@
 | 2026-11-26T12:49:53Z | VulnCheck submission package prepared; report archived | `submission/vulncheck/`, `~/BugBounty/agent-infra-sandbox/20261126/124953/` |
 | 2026-11-26T12:55Z | This repository made public with vendor-contact proof and timeline | this file, `VENDOR-CONTACT.md` |
 | 2026-11-26T13:05:50Z | VulnCheck report submitted — ID `3fd9874f-480e-49c5-868a-2b0bf24d1a6b` | `https://vulncheck.com/advisories/report` |
+| 2026-12-02T13:32Z | Upstream re-check: HEAD still `7f1afaf` (zero new commits), latest release `v1.11.0`, `ghcr.io/agent-infra/sandbox:latest` digest still `sha256:6328d7fd…` — no fix | `git ls-remote`, GHCR manifest |
+| 2026-12-02T14:40:20Z | MITRE CNA-LR CVE ID request submitted — CAN `CAN-2026-2046430` (fallback after VulnCheck could not assign); awaiting review/CVE assignment | `submission/mitre/form-answers.md` |
 | _TBD_ | Vendor response / CVE assigned | — |
 
 ## Notes
