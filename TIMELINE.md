@@ -18,8 +18,9 @@
 | 2026-11-26T13:05:50Z | VulnCheck report submitted — ID `3fd9874f-480e-49c5-868a-2b0bf24d1a6b` | `https://vulncheck.com/advisories/report` |
 | 2026-12-02T13:32Z | Upstream re-check: HEAD still `7f1afaf` (zero new commits), latest release `v1.11.0`, `ghcr.io/agent-infra/sandbox:latest` digest still `sha256:6328d7fd…` — no fix | `git ls-remote`, GHCR manifest |
 | 2026-12-02T14:40:20Z | MITRE CNA-LR CVE ID request submitted — CAN `CAN-2026-2046430` (fallback after VulnCheck could not assign); awaiting review/CVE assignment | `submission/mitre/form-answers.md` |
-| 2026-12-03T17:25:55Z | VulDB submission received (`vuldb.com/?submit`) — title "agent-infra (ByteDance) sandbox container image / nginx gateway 3fd9874f nginx ?x=.json auth bypass → file read + root RCE", CVE requested; under moderation, entry ID pending (`vuldb.com/my/submits`). Note: the form's Source field pointed at `github.com/Teycir/agentfs-cve` (wrong repo — this finding's repo is `Teycir/agent-infra-sandbox-auth-bypass`); correction may be needed at processing | `[VulDB] Submit received` email 2026-12-03T18:25:55+01:00 |
-| _TBD_ | Vendor response / CVE assigned / VulDB entry ID | — |
+| 2026-12-03T17:13:29Z | VulDB submission #1 received (`vuldb.com/?submit`) — RT-01 nginx `?x=.json` auth bypass → file read + root RCE; Source = this repo (correct); CVE requested; under moderation | `evidence/disclosure/20261203T171329Z_vuldb_submit_received.eml` |
+| 2026-12-03T17:25:55Z | VulDB submission #2 received — same RT-01 finding (duplicate submit); Source field mistakenly pointed at `github.com/Teycir/agentfs-cve`; CVE requested; under moderation. Possible duplicate entry — moderation should merge | `evidence/disclosure/20261203T172555Z_vuldb_submit_received.eml` |
+| _TBD_ | Vendor response / CVE assigned / VulDB entry ID(s) (`vuldb.com/my/submits`) | — |
 
 ## Notes
 
