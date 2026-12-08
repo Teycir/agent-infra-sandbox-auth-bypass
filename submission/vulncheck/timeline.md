@@ -16,7 +16,8 @@
 | 2026-11-26T12:49Z | VulnCheck submission package prepared | this directory |
 | 2026-11-26T12:55Z | Report repo made public; `VENDOR-CONTACT.md` + `TIMELINE.md` added as contact proof | repo HTTP 200 |
 | 2026-11-26T13:05:50Z | VulnCheck report submitted — ID `3fd9874f-480e-49c5-868a-2b0bf24d1a6b` | `https://vulncheck.com/advisories/report` |
-| _TBD_ | CVE assigned / vendor response | — |
+| 2026-12-08T17:31:54Z | CVE-2026-147579 assigned and published by VulnCheck (CNA) | https://www.cve.org/CVERecord?id=CVE-2026-147579 |
+| _TBD_ | Vendor response | — |
 
 ## Notes
 

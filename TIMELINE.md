@@ -20,7 +20,8 @@
 | 2026-12-02T14:40:20Z | MITRE CNA-LR CVE ID request submitted — CAN `CAN-2026-2046430` (fallback after VulnCheck could not assign); awaiting review/CVE assignment | `submission/mitre/form-answers.md` |
 | 2026-12-03T17:13:29Z | VulDB submission #1 received (`vuldb.com/?submit`) — RT-01 nginx `?x=.json` auth bypass → file read + root RCE; Source = this repo (correct); CVE requested; under moderation | `evidence/disclosure/20261203T171329Z_vuldb_submit_received.eml` |
 | 2026-12-03T17:25:55Z | VulDB submission #2 received — same RT-01 finding (duplicate submit); Source field mistakenly pointed at `github.com/Teycir/agentfs-cve`; CVE requested; under moderation. Possible duplicate entry — moderation should merge | `evidence/disclosure/20261203T172555Z_vuldb_submit_received.eml` |
-| _TBD_ | Vendor response / CVE assigned / VulDB entry ID(s) (`vuldb.com/my/submits`) | — |
+| 2026-12-08T17:31:54Z | CVE-2026-147579 assigned and published by VulnCheck (CNA) | https://www.cve.org/CVERecord?id=CVE-2026-147579 |
+| _TBD_ | Vendor response / VulDB entry ID(s) (`vuldb.com/my/submits`) | — |
 
 ## Notes
 
